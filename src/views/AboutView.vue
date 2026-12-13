@@ -10,7 +10,7 @@
         <div data-reveal>
           <img
             class="about-portrait"
-            src="/img/wilson-acioli-color.jpg"
+            src="/img/wilson-acioli-black-friday.jpg"
             alt="Retrato de Wilson Acioli"
             loading="lazy"
           >

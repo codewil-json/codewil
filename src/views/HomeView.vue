@@ -50,10 +50,14 @@
       </div>
       <div class="hero-portrait" data-reveal>
         <img
-          src="/img/wilson-acioli-corporate.jpg"
-          alt="Wilson Acioli em seu ambiente de trabalho"
+          src="/img/wilson-acioli-black-friday.jpg"
+          alt="Retrato de Wilson Acioli usando óculos escuros"
           fetchpriority="high"
         >
+        <span class="dev-chip" aria-hidden="true">
+          <span class="dev-status"></span>
+          <code>&lt;dev /&gt; online</code>
+        </span>
         <div class="hero-caption">
           <strong>Wilson Acioli</strong>
           <span>Desenvolvedor Full Stack</span>

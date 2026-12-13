@@ -8,7 +8,7 @@
           alt=""
           aria-hidden="true"
         >
-        <span>CodeWil</span>
+        <!-- <span>CodeWil</span> -->
       </RouterLink>
       <p>© {{ year }} Wilson Acioli. Todos os direitos reservados.</p>
       <nav aria-label="Redes sociais">

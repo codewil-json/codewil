@@ -11,7 +11,7 @@ function setTheme(nextTheme: Theme) {
   document.documentElement.dataset.theme = nextTheme;
   localStorage.setItem('codewil-theme', nextTheme);
   const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-  if (themeColor) themeColor.content = nextTheme === 'dark' ? '#0c100e' : '#f3f6ef';
+  if (themeColor) themeColor.content = nextTheme === 'dark' ? '#101713' : '#f3f5ef';
 }
 
 export function useTheme() {

@@ -9,7 +9,7 @@
           aria-hidden="true"
         >
         <span class="brand-copy">
-          <strong>CodeWil</strong>
+          <!-- <strong>CodeWil</strong> -->
           <!-- <span>Wilson Acioli</span> -->
         </span>
       </RouterLink>

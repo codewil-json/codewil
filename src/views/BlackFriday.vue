@@ -28,18 +28,19 @@
           </p>
         </div>
 
-        <div class="campaign-art" aria-label="Black Friday CodeWil: seu próximo projeto digital">
-          <div class="art-orbit orbit-one"></div>
-          <div class="art-orbit orbit-two"></div>
-          <div class="art-card">
-            <span class="art-overline">BLACK FRIDAY</span>
-            <span class="art-divider"></span>
-            <strong>Seu projeto.<br>Seu próximo nível.</strong>
-            <span class="art-caption">Condições especiais sob consulta</span>
-            <span class="art-stamp" aria-hidden="true">CW</span>
+        <div class="campaign-art">
+          <div class="portrait-frame">
+            <img
+              src="/img/wilson-acioli-black-friday.jpg"
+              alt="Wilson Acioli, desenvolvedor Full Stack"
+              fetchpriority="high"
+            >
+            <span class="portrait-index">CW / 01</span>
+            <div class="portrait-caption">
+              <span>Seu projeto começa com uma conversa</span>
+              <strong>Wilson Acioli <span>·</span> CodeWil</strong>
+            </div>
           </div>
-          <span class="art-spark spark-one" aria-hidden="true">✳</span>
-          <span class="art-spark spark-two" aria-hidden="true">✦</span>
         </div>
       </div>
     </section>
@@ -113,24 +114,47 @@ useSeo(
 
 <style scoped>
 .black-friday-page {
-  --campaign-accent: #ff6a36;
-  --campaign-glow: rgba(255, 106, 54, 0.18);
+  --campaign-accent: #a3e50a;
+  --campaign-glow: rgba(163, 229, 10, 0.12);
   overflow: hidden;
 }
 
 .campaign-hero {
   position: relative;
-  padding: clamp(72px, 10vw, 128px) 0 clamp(80px, 10vw, 132px);
+  isolation: isolate;
+  padding: clamp(64px, 8vw, 104px) 0 clamp(76px, 9vw, 118px);
   background:
-    radial-gradient(ellipse at 82% 45%, var(--campaign-glow), transparent 34%),
+    radial-gradient(ellipse at 76% 45%, var(--campaign-glow), transparent 38%),
     linear-gradient(145deg, var(--page), var(--surface-soft));
+}
+
+.campaign-hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--border) 42%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--border) 42%, transparent) 1px,
+      transparent 1px
+    );
+  background-position: center center;
+  background-size: 56px 56px;
+  content: "";
+  mask-image: linear-gradient(to bottom, black 0%, rgba(0, 0, 0, 0.78) 55%, transparent 100%);
+  pointer-events: none;
 }
 
 .hero-layout {
   display: grid;
   align-items: center;
-  gap: clamp(40px, 8vw, 112px);
-  grid-template-columns: minmax(0, 1fr) minmax(300px, 0.85fr);
+  gap: clamp(42px, 8vw, 108px);
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.82fr);
 }
 
 .hero-copy {
@@ -166,10 +190,10 @@ useSeo(
 }
 
 .hero-copy h1 {
-  max-width: 700px;
-  margin: 24px 0;
-  font-size: clamp(42px, 6vw, 76px);
-  letter-spacing: -0.07em;
+  max-width: 650px;
+  margin: 22px 0;
+  font-size: clamp(42px, 5.8vw, 72px);
+  letter-spacing: -0.055em;
   line-height: 1.02;
 }
 
@@ -202,7 +226,7 @@ useSeo(
   border: 1px solid var(--campaign-accent);
   border-radius: 4px;
   background: var(--campaign-accent);
-  color: #1c100b;
+  color: #12190a;
   font-size: 13px;
   font-weight: 800;
   transition: background-color 160ms ease, transform 160ms ease;
@@ -210,7 +234,7 @@ useSeo(
 
 .campaign-button:hover {
   transform: translateY(-2px);
-  background: #ff8155;
+  background: #b7f52a;
 }
 
 .campaign-button ion-icon {
@@ -238,108 +262,87 @@ useSeo(
 
 .campaign-art {
   position: relative;
-  display: grid;
-  min-height: 370px;
-  place-items: center;
-  isolation: isolate;
+  padding: 18px 22px 26px 0;
 }
 
-.art-orbit {
-  position: absolute;
-  z-index: -1;
-  width: 290px;
-  height: 290px;
-  border: 1px solid color-mix(in srgb, var(--campaign-accent) 30%, transparent);
-  border-radius: 50%;
-}
-
-.orbit-one {
-  transform: scale(1.2);
-}
-
-.orbit-two {
-  transform: scale(1.55);
-  opacity: 0.45;
-}
-
-.art-card {
+.portrait-frame {
   position: relative;
-  display: flex;
-  width: min(340px, 80%);
-  min-height: 280px;
-  flex-direction: column;
-  justify-content: center;
-  padding: 34px;
-  border: 1px solid color-mix(in srgb, var(--campaign-accent) 42%, var(--border));
-  border-radius: 8px;
-  background:
-    linear-gradient(
-      145deg,
-      color-mix(in srgb, var(--surface-raised) 94%, transparent),
-      var(--surface)
-    ),
-    var(--surface);
-  box-shadow: 0 32px 90px rgba(0, 0, 0, 0.28), 0 0 55px var(--campaign-glow);
-  transform: rotate(3deg);
+  width: 100%;
+  max-width: 430px;
+  aspect-ratio: 0.86;
+  margin-left: auto;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-raised);
+  box-shadow: 24px 24px 0 color-mix(in srgb, var(--campaign-accent) 15%, transparent);
 }
 
-.art-overline {
-  color: var(--campaign-accent);
-  font-family: "DM Mono", monospace;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-}
-
-.art-divider {
-  width: 38px;
-  height: 2px;
-  margin: 20px 0;
-  background: var(--campaign-accent);
-}
-
-.art-card strong {
-  max-width: 245px;
-  font-size: 32px;
-  letter-spacing: -0.06em;
-  line-height: 1.08;
-}
-
-.art-caption {
-  margin-top: 22px;
-  color: var(--muted);
-  font-size: 11px;
-}
-
-.art-stamp {
+.portrait-frame::after {
   position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(transparent, rgba(5, 8, 6, 0.86));
+  content: "";
+  pointer-events: none;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  transition: transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.portrait-frame:hover img {
+  transform: scale(1.035);
+}
+
+.portrait-index {
+  position: absolute;
+  z-index: 1;
+  top: 18px;
+  left: 18px;
+  padding: 5px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(12, 16, 14, 0.6);
+  color: #fff;
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+
+.portrait-caption {
+  position: absolute;
+  z-index: 1;
   right: 22px;
   bottom: 20px;
+  left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #fff;
+}
+
+.portrait-caption > span {
+  color: rgba(255, 255, 255, 0.72);
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.portrait-caption strong {
+  font-size: 19px;
+  letter-spacing: -0.03em;
+}
+
+.portrait-caption strong span {
   color: var(--campaign-accent);
-  font-size: 15px;
-  font-weight: 900;
-  letter-spacing: -0.08em;
-}
-
-.art-spark {
-  position: absolute;
-  color: var(--campaign-accent);
-}
-
-.spark-one {
-  top: 50px;
-  right: 15%;
-  font-size: 25px;
-}
-
-.spark-two {
-  bottom: 48px;
-  left: 10%;
-  font-size: 34px;
 }
 
 .solutions-section {
   padding: clamp(68px, 9vw, 108px) 0;
+  border-top: 1px solid var(--border);
   background: var(--page);
 }
 
@@ -375,8 +378,8 @@ useSeo(
   min-height: 220px;
   padding: 27px;
   border: 1px solid var(--border);
-  border-radius: 5px;
-  background: var(--surface);
+  border-radius: 3px;
+  background: linear-gradient(145deg, var(--surface), var(--page));
   transition: border-color 160ms ease, transform 160ms ease;
 }
 
@@ -439,13 +442,24 @@ useSeo(
 }
 
 @media (max-width: 760px) {
+  .campaign-hero {
+    padding-top: 58px;
+  }
+
   .hero-layout {
-    gap: 20px;
+    gap: 38px;
     grid-template-columns: 1fr;
   }
 
   .campaign-art {
-    min-height: 330px;
+    width: min(100%, 480px);
+    margin-inline: auto;
+    padding: 0 12px 14px 0;
+  }
+
+  .portrait-frame {
+    max-width: 100%;
+    aspect-ratio: 1.08;
   }
 
   .solutions-grid {
@@ -477,13 +491,8 @@ useSeo(
     min-height: 290px;
   }
 
-  .art-card {
-    min-height: 250px;
-    padding: 28px;
-  }
-
-  .art-card strong {
-    font-size: 28px;
+  .portrait-caption strong {
+    font-size: 17px;
   }
 }
 

@@ -3,8 +3,8 @@
     <header class="links-profile" data-reveal>
       <img
         class="links-avatar"
-        src="/img/wilson-acioli-bw.jpg"
-        alt="Retrato em preto e branco de Wilson Acioli"
+        src="/img/wilson-acioli-black-friday.jpg"
+        alt="Retrato de Wilson Acioli usando óculos escuros"
         fetchpriority="high"
       >
       <span class="availability">Disponível para projetos</span>
